@@ -1,7 +1,5 @@
 # ronde 1
-
 ## raoul en william
-
 spelen veel spelletjes op bv consoles, maar spelen ook met lego etc.
 gebruiken chromebooks voor rekenen, automatisering. Vorig jaar veel over energie gehad.
 Voor schooltijd een spelletje.
@@ -13,7 +11,6 @@ Leukste geschiedenis en rekenen.
 Ze krijgen ook engels, moeilijk maar het gaat wel.
 
 ### Het spel
-
 De jongens begrijpen met enige uitleg hoe het spel werkt en kennen ook een spel dat er op lijkt ( simcity). “Het is een kleinere versie van Simcity”.
 Kunnen het doel van het spel navertellen. Raoul denkt dat het wel een heel leuk spel wordt.
 
@@ -22,8 +19,8 @@ Als je teveel geld hebt dat je dingen aan kan verkopen dmv kraampje.
 Online mogelijkheden (vrienden maken, samenwerken)
 
 
-# Ronde 2
 
+# Ronde 2
 ## Levi, kent, wallace
 Ze hebben rekenen, natuurkunde/biologie, aardrijkskunde, taal, geschiedenis.
 Er wordt Minecraft, racespellen, mario kart gespeeld. Ze spelen op computer, laptop, switch, telefoon.
@@ -43,8 +40,8 @@ Vinden het een goed idee om het spel op te kunnen slaan.
 Ze vinden het over het algemeen wel een leuk spel.
 
 
-# Ronde 3
 
+# Ronde 3
 ## Micha, Hilko, Fuat
 
 Spelen fifa mobile/18, Minecraft, Kick the bunny. Vinden bouwspelletjes wel leuk.
@@ -62,8 +59,8 @@ Evt zelf rivier kunnen aanleggen, land erbij halen.
 Camera angle veranderen.
 
 
-# Ronde 4
 
+# Ronde 4
 ## Lisa, Romée, Paola
 Vinden het leuk om Momio te spelen. Vinden gym leuk
 Weten niet wat groene energie is. Beginnen snappen het na enige uitleg.
