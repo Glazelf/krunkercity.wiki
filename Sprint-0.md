@@ -3,6 +3,7 @@ Sprint 0 proces Gideon
 Sprint 0 proces Mathijs
 ![](https://i.imgur.com/C8ZgwfA.jpg)
 ![](https://i.imgur.com/qiidDDb.jpg)
+
 Sprint 0 proces Robin
 ![](https://i.imgur.com/muMHOel.jpg)
 ![](https://i.imgur.com/qHInmlZ.jpg)
