@@ -2,7 +2,9 @@ Wiki inhoud
 
 * [Feedback basisschool](https://github.com/Glazelf/KrunkerCity/wiki/Feedback-basisschool)
 * [Paper prototype](https://github.com/Glazelf/KrunkerCity/wiki/Paper-Prototype)
-* [Project planning](https://github.com/Glazelf/KrunkerCity/wiki/Project-Planning)
+* [Planning sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/Planning-sprint-1)
+* [Reflectie spring 1](https://github.com/Glazelf/KrunkerCity/wiki/Reflectie-sprint-1)
 * [Scenario](https://github.com/Glazelf/KrunkerCity/wiki/Scenario)
 * [Sprint 0](https://github.com/Glazelf/KrunkerCity/wiki/Sprint-0)
-* [UML diagram](https://github.com/Glazelf/KrunkerCity/wiki/UML-Diagram)
+* [Sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/Sprint-1)
+* [UML diagram sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/UML-Diagram-sprint-1)
