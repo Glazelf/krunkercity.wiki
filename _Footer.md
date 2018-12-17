@@ -12,3 +12,4 @@ Wiki inhoud
 * [Sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/Sprint-1)
 * [Sprint 2](https://github.com/Glazelf/KrunkerCity/wiki/Sprint-2)
 * [UML diagram sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/UML-Diagram-sprint-1)
+* [UML diagram sprint 2](https://github.com/Glazelf/KrunkerCity/wiki/UML-Diagram-sprint-2)
