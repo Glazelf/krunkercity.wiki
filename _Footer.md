@@ -1,6 +1,6 @@
 Wiki inhoud
 
-* [Feedback basisschool](https://github.com/Glazelf/KrunkerCity/wiki/Feedback-basisschool)
+* [Feedback basisschool prototype](https://github.com/Glazelf/KrunkerCity/wiki/Feedback-basisschool-prototype)
 * [Paper prototype](https://github.com/Glazelf/KrunkerCity/wiki/Paper-Prototype)
 * [Planning sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/Planning-sprint-1)
 * [Reflectie spring 1](https://github.com/Glazelf/KrunkerCity/wiki/Reflectie-sprint-1)
