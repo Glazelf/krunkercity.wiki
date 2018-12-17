@@ -1,4 +1,4 @@
-# ronde 1
+# Ronde 1
 ## raoul en william
 spelen veel spelletjes op bv consoles, maar spelen ook met lego etc.
 gebruiken chromebooks voor rekenen, automatisering. Vorig jaar veel over energie gehad.
