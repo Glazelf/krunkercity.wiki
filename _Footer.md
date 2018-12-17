@@ -4,6 +4,7 @@ Wiki inhoud
 * [Feedback basisschool prototype](https://github.com/Glazelf/KrunkerCity/wiki/Feedback-basisschool-prototype)
 * [Paper prototype](https://github.com/Glazelf/KrunkerCity/wiki/Paper-Prototype)
 * [Planning sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/Planning-sprint-1)
+* [Planning sprint 2](https://github.com/Glazelf/KrunkerCity/wiki/Planning-Sprint-2)
 * [Reflectie spring 1](https://github.com/Glazelf/KrunkerCity/wiki/Reflectie-sprint-1)
 * [Scenario](https://github.com/Glazelf/KrunkerCity/wiki/Scenario)
 * [Sprint 0](https://github.com/Glazelf/KrunkerCity/wiki/Sprint-0)
