@@ -1,5 +1,5 @@
 # Ronde 1
-## raoul en william
+## Raoul en William
 spelen veel spelletjes op bv consoles, maar spelen ook met lego etc.
 gebruiken chromebooks voor rekenen, automatisering. Vorig jaar veel over energie gehad.
 Voor schooltijd een spelletje.
@@ -21,7 +21,7 @@ Online mogelijkheden (vrienden maken, samenwerken)
 
 
 # Ronde 2
-## Levi, kent, wallace
+## Levi, Kent, Wannes
 Ze hebben rekenen, natuurkunde/biologie, aardrijkskunde, taal, geschiedenis.
 Er wordt Minecraft, racespellen, mario kart gespeeld. Ze spelen op computer, laptop, switch, telefoon.
 
