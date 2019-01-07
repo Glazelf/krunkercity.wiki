@@ -1,4 +1,3 @@
-# Reflectie sprint 2
 ## Wat vonden wij goed gaan
 We werken goed samen en zijn altijd aanwezig. Iedereen weet wat ie moet doen en als er een probleem is lossen wij dat samen op.
 
