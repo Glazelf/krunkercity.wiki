@@ -15,3 +15,4 @@ Wiki inhoud
 * [Sprint 3](https://github.com/Glazelf/KrunkerCity/wiki/Sprint-3)
 * [UML diagram Sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/UML-Diagram-sprint-1)
 * [UML diagram Sprint 2](https://github.com/Glazelf/KrunkerCity/wiki/UML-Diagram-sprint-2)
+* [UML diagram Sprint 3](https://github.com/Glazelf/KrunkerCity/wiki/UML-Diagram-Sprint-3)
