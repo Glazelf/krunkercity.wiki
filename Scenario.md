@@ -1,4 +1,4 @@
-# [naam] scenario
+# Krunker City scenario
 
 Het scenario begint op het menuscherm. Op dat scherm heeft de speler de mogelijkheid om een level te kiezen. De eerste keer kan hij alleen het eerste level kiezen. De andere levels zijn niet beschikbaar tot het level ervoor is uitgespeeld. In dit scenario is het tweede level ook al beschikbaar. De speler klikt op het tweede level. Nu komt hij in het speelscherm van level 2. Op dit scherm is een stad zichtbaar. De speler klikt op de doelen onderin het scherm. Daardoor ziet hij wat hij moet doen om level 2 uit te spelen. Voor level 2 is dit het CO2 probleem oplossen, een bepaalde hoeveelheid energie op te wekken en om wat geld te verdienen. De speler kan de kolencentrale gebruiken om geld te verdienen, maar krijgt daardoor wel CO2 uitstoot. Het geld kan de speler gebruiken om nieuwe energie bronnen op daarvoor bestemde plekken te bouwen. Fossiele energiebronnen verhogen de CO2 uitstoot, de duurzame bronnen niet. Wanneer de speler de juiste dingen heeft gebouwd is de CO2 uitstoot laag genoeg en kan hij energie opwekken en geld verdienen. 
 
