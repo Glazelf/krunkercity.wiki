@@ -6,6 +6,7 @@ Wiki inhoud
 * [Planning Sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/Planning-sprint-1)
 * [Planning Sprint 2](https://github.com/Glazelf/KrunkerCity/wiki/Planning-Sprint-2)
 * [Planning Sprint 3](https://github.com/Glazelf/KrunkerCity/wiki/Planning-Sprint-3)
+* [Proces Samenwerking](https://github.com/Glazelf/krunkercity/wiki/Proces-Samenwerking)
 * [Reflectie Sprint 1](https://github.com/Glazelf/KrunkerCity/wiki/Reflectie-sprint-1)
 * [Reflectie Sprint 2](https://github.com/Glazelf/KrunkerCity/wiki/Reflectie-sprint-2)
 * [Scenario](https://github.com/Glazelf/KrunkerCity/wiki/Scenario)
