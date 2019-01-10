@@ -1,1 +1,1 @@
-![Met 10 stickers is Krunker City op de 4e plek gekomen van de beoordeling van de basisschool](https://i.imgur.com/QbU9GWs.jpg)
+![Met 10 stickers is Krunker City op de 4e plaats gekomen](https://i.imgur.com/QbU9GWs.jpg)
